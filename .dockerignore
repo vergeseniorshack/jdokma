@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.gitignore
+.venv
+.uv-cache
+.idea
+__pycache__
+*.pyc
+logs/
+test_scripts/
+config/auth.json
+*.md
+*.bat
+*.ps1
+.dockerignore
+.env
+.env.*
+!.env.example
